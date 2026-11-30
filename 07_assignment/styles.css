@@ -5,15 +5,14 @@ body{
 }
 
 main{
-    margin: 100px;
+    margin: 100px 500px;
 }
 
 h1 {
     color: #ef2863;
-    font-size: 50px;
+    font-size: 70px;
     font-weight: bolder;
-    margin: 0px;
-    margin-top: 40px;
+    margin: 100px 0px 70px 0px;
 }
 
 h2 {
@@ -47,30 +46,26 @@ header{
     border: solid 10px #7abf48;
 }
 
-
 nav > ul{
     display: flex;
     gap: 100px;
     list-style-type: none;
     justify-content: center;
-    padding-bottom: 30px;
+    padding-bottom: 80px;
 }
-
-
 
 a {
     text-decoration: none;
     color: #7abf48;
     font-weight: bold;
+    font-size: 30px;
 }
 
 a:hover{
     color: #ef2863;
-    font-size: 20px;
+    font-size: 32px;
 }
-
 /* PROJECT /TABLE -----------------------------------------*/
-
 .projects{
     margin-top: 50px;
     border: dashed #f3a8af 5px;
@@ -79,25 +74,19 @@ a:hover{
     background-color: #fbeded;
 }
 
-
-
 th, td{
     border: solid #7abf48 2px;
     padding: 20px 30px;
-    text-align: center;
-    
+    text-align: center; 
 }
-
-
 /* FORM PART -----------------------------------------*/
 form{
-    margin: 0px 250px;
+    margin: 0px 600px;
     border: dashed #f3a8af 5px;
     border-radius: 30px;
     padding: 10px 100px;
     background-color: #fbeded;
 }
-
 
 .new-line{
     margin-top: 10px;
@@ -106,13 +95,10 @@ form{
     line-height: 30px;
 }
 
-
-
 input[type="text"] {
     padding: 5px;
     border: solid #ef2863 2px;
     border-radius: 5px;
-
 }
 
 textarea{
@@ -132,8 +118,7 @@ input[type="submit"] {
     font-size: 20px;
     font-weight: bold;
     margin: 40px 0px;
-    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
-    
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15); 
 }
 
 button {
@@ -145,15 +130,17 @@ input[type="submit"]:hover {
     background-color: #7abf48;
 }
 
+#label-comments{
+    font-size: 20px;
+    font-weight: bold;
+}
 /* FOOOOTER-----------------------------------------*/
-
 footer{
     padding: 10px;
     background-color: #fbeded;
     margin-top: 100px;
     text-align: center;
     border-top: solid #ef2863 5px;
-    
 }
 
 .footer-text{

@@ -1,0 +1,258 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*HEADDDDDDDDDER PARTTTTTTTTTTTT */
+header {
+    background-image: url(assets/banner.png);
+    background-size: 100% 100%;
+    height: 100vh;
+}
+
+.log-in-strip {
+    height: 50px;
+    margin: 0 140px;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    vertical-align: middle;
+}
+
+.log-in-strip div {
+    display: flex;
+    align-items: center;
+}
+
+.translation-container {
+    background-color: #181717d2;
+    border: solid white 1px;
+    border-radius: 5px;
+    margin-right: 10px;
+    padding: 7px 8px;
+    width: 110px;
+}
+
+.translate-icon {
+    height: 14px;
+    margin-right: 5px;
+}
+
+#language {
+    background-color: #181717d2;
+    color: white;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.log-in-strip button {
+    padding: 8px 18px;
+    font-size: 14px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* center part of header */
+
+.center-header {
+    text-align: center;
+    width: 580px;
+    height: 500px;
+    margin-inline: auto;
+    margin-top: 160px;
+}
+
+.center-header h1 {
+    font-size: 57px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 0;
+    line-height: 70px;
+}
+
+.center-header h2 {
+    font-size: 20px;
+    font-weight: lighter;
+    margin: 20px 0 30px 0;
+    font-weight: bold;
+}
+
+.center-header h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: lighter;
+}
+
+.sub-container {
+    display: flex;
+    height: 50px;
+    margin-inline: auto;
+    gap: 8px;
+}
+
+.sub-container input {
+    flex: 4;
+    padding: 5px 0;
+    border: white solid 1px;
+    border-radius: 3px;
+    background-color: #181717d2;
+}
+
+.sub-container input::placeholder {
+    color: white;
+    padding-left: 10px;
+    font-size: 14px;
+}
+
+.sub-container button {
+    flex: 2;
+    background-color: #e50914;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.sub-container button:hover,
+.log-in-strip button:hover {
+    background-color: #a7050d;
+}
+
+/*TREENDDDDDDDDDINGGGGGGGG NOWWWWWWWWW*/
+.top-ten img {
+    width: 200px;
+}
+
+main {
+    margin: 0 150px;
+}
+
+/*DROOOOOOOOOOOP DOWWWWWWWWWWWWWWWW*/
+
+#content-type,
+.country {
+    background-color: #1f1e1ed2;
+    border: solid white 1px;
+    color: white;
+    border-radius: 5px;
+    margin: 0 10px 20px 0;
+    padding: 7px 8px;
+    width: 110px;
+}
+
+.top-ten {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-ten h2 {
+    background-color: rgba(61, 61, 61, 0.637);
+    align-items: center;
+    padding: 35px 5px;
+    font-weight: lighter;
+    border-radius: 3px;
+}
+
+.top-ten h2:hover {
+    background-color: rgba(39, 39, 39, 0.808);
+}
+
+/*MORE REASSONNNNNNNNNS TO JOINNNNNNNNN*/
+
+h2 {
+    margin-top: 60px;
+}
+
+.box-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.box-container > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(to bottom right, #191f41, #200d16);
+    padding: 25px 20px;
+    border-radius: 10px;
+}
+
+.box-container div h3 {
+    font-size: 20px;
+}
+
+.box-container div p {
+    font-size: 14px;
+    margin-bottom: 50px;
+}
+
+.image-container {
+    height: 40px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/*FREEEEEQUENTLYYYYY ASKED QUESTION*/
+
+.qna div {
+    background-color: rgb(41, 41, 41);
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.qna div:hover {
+    background-color: rgb(87, 86, 86);
+}
+
+.buttom-sub {
+    align-items: center;
+}
+
+.qna h4 {
+    text-align: center;
+    margin-top: 60px;
+}
+
+main .sub-container {
+    width: 700px;
+}
+
+/*FOOOOOOOOOOOOTERRRRRRRRR*/
+
+footer {
+    margin: 50px 150px;
+}
+
+footer > a {
+    color: white;
+}
+
+table {
+    width: 100%;
+    height: 150px;
+    margin: 40px 0;
+    table-layout: fixed;
+}
+
+td a {
+    color: white;
+    font-size: 14px;
+}
+
+h4{
+    font-size: 12px;
+    font-weight: lighter;
+}

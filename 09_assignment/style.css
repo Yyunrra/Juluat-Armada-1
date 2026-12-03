@@ -45,7 +45,6 @@ header{
 }
 
 body{
-
     margin: 20px;
     border: solid gray 2px;
 }
@@ -55,8 +54,6 @@ body{
     background-color: rgb(208, 212, 216);
     padding: 20px;
     width: 600px;
-    
-
 }
 
 .box{

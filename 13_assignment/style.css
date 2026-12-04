@@ -41,7 +41,7 @@ header {
     margin-right: 5px;
 }
 
-#language {
+.language {
     background-color: #181717d2;
     color: white;
     border: none;
@@ -136,7 +136,7 @@ main {
 
 /*DROOOOOOOOOOOP DOWWWWWWWWWWWWWWWW*/
 
-#content-type,
+.content-type,
 .country {
     background-color: #1f1e1ed2;
     border: solid white 1px;

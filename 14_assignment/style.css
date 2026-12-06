@@ -48,15 +48,11 @@ h2 {
     font-weight: lighter;
 }
 
-#labs {
-    font-weight: bold;
-}
-
-.search-bar {
+form {
     display: flex;
 }
 
-#search {
+.search {
     width: 780px;
     border: solid #d7dadd 1px;
     border-radius: 5px;
@@ -116,7 +112,7 @@ menu li a div h2 {
     margin-left: 10px;
 }
 
-#labs {
+.labs {
     font-size: 12px;
     font-weight: bold;
     margin-bottom: 20px;
@@ -249,16 +245,16 @@ main > h1 {
     margin-bottom: 40px;
 }
 
-#orange-button {
+.orange-button {
     background-color: #e7700d;
     border: none;
 }
 
-#orange-button:hover {
+.orange-button:hover {
     background-color: #ce620a;
 }
 
-#gray-background {
+.gray-background {
     color: white;
     background-color: #3b4045;
 }

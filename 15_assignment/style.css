@@ -59,7 +59,7 @@ header button:hover {
     background-color: #33383f;
 }
 
-.search-section {
+form {
     margin-left: auto;
     border: white solid 1px;
     display: flex;
@@ -68,24 +68,24 @@ header button:hover {
     border-radius: 5px;
 }
 
-.search-section img {
+form img {
     width: 17px;
     height: 17px;
     margin-right: 5px;
 }
 
-.search-section input {
+form input {
     background-color: #25292e;
     border: none;
     width: 80%;
 }
 
-.search-section input::placeholder {
+form input::placeholder {
     font-size: 14px;
     font-weight: bold;
 }
 
-#slash {
+.slash {
     margin-left: auto;
 }
 

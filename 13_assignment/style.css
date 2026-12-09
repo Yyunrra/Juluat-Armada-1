@@ -151,6 +151,7 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .top-ten h2 {
@@ -175,6 +176,7 @@ h2 {
     display: flex;
     justify-content: space-between;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 .box-container > div {

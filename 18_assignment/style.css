@@ -23,7 +23,7 @@ header {
 }
 
 header img {
-    height: 40px;
+    height: 50%;
 }
 
 nav {
@@ -79,108 +79,17 @@ header .dark-button {
     color: white;
 }
 
-@media (max-width: 480px){
-
-    menu{
-        display: none;
-    }
-    .search {
-        border: solid red;
-    }
-
-    header>img{
-        display: none;
-    }
-
-    header{
-        display: flex;
-        flex-direction: column-reverse;
-        border: solid red;
-    }
-
-     main {
-        margin: 55px 10px 70px 180px;
-    }
-
-    menu {
-        list-style: none;
-        text-decoration: none;
-        position: fixed;
-        left: 10px;
-        margin-top: 40px;
-    }
-
-    .hero-part {
-        flex-direction: column;
-    }
-
-    .hero-part > div {
-        width: 500px;
-        margin: 60px 0 50px 50px;
-    }
-
-    .hero-part > img {
-        margin: auto;
-        width: 480px;
-    }
-
-    .second-style {
-        flex-direction: column;
-    }
-
-    .second-style > div {
-        margin: 40px 20px 10px 35px;
-    }
-
-    .second-style > img {
-        align-self: flex-end;
-        width: 95%;
-    }
-
-    .logo-pic {
-        height: 40px;
-        margin-bottom: 20px;
-    }
-
-    /*3rd sytle          4th column yung may split*/
-
-    .split-row {
-        flex-direction: column;
-    }
-
-    .third-style {
-        border-radius: 10px;
-        width: 93%;
-    }
-
-    main > h1 {
-        text-align: center;
-    }
-
-
-
-
-
-    
-
-    main {
-        margin: 0px;
-    }
-
-
-}
-
 /*MAAAAAAAAINNNNNNNNNNN CONTEEEEEEEEENTTTT*/
 
 main {
-    margin: 55px 100px 70px 280px;
+    margin: 55px 5% 70px 20%;
 }
 
 menu {
     list-style: none;
     text-decoration: none;
     position: fixed;
-    left: 120px;
+    left: 8%;
     margin-top: 40px;
 }
 
@@ -224,17 +133,18 @@ menu li a div h2 {
 
 .hero-part > div {
     width: 560px;
-    margin: 60px 0 50px 50px;
+    margin: 60px 0 50px 3%;
 }
 
 .hero-part > img {
     margin-top: 80px;
-    width: 480px;
+    width: 50%;
+    align-self: center;
 }
 
 .hero-part h1 {
     font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
-    font-size: 37px;
+    font-size: 30px;
     color: #3b4045;
 }
 
@@ -258,7 +168,7 @@ menu li a div h2 {
 
 .hero-part p {
     margin: 30px 0px;
-    font-size: 18px;
+    font-size: 16px;
     line-height: 25px;
 }
 
@@ -319,7 +229,8 @@ main > h1 {
 
 .second-style > img {
     margin-top: 50px;
-    width: 480px;
+    width: 50%;
+    align-self: flex-end;
 }
 
 .logo-pic {
@@ -360,6 +271,135 @@ main > h1 {
     margin-top: 40px;
     width: 50%;
     padding: 40px 20px 50px 35px;
+}
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        height: 60px;
+        padding: 10px 0 15px 0;
+        position: static;
+    }
+
+    header img {
+        height: 20px;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    h2 {
+        font-weight: lighter;
+    }
+
+    form {
+        display: flex;
+        justify-content: space-between;
+        width: 90%;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    header input::placeholder {
+        padding-left: 10px;
+        font-size: 10px;
+    }
+
+    header button {
+        padding: 10px 6px;
+        font-size: 10px;
+    }
+
+    header .dark-button {
+        background-color: #1e7ede;
+        color: white;
+    }
+
+    menu {
+        display: none;
+    }
+
+    main {
+        margin: 0px 10px 70px 10px;
+    }
+
+    .hero-part,
+    .second-style {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero-part > div {
+        width: 90%;
+        margin: 30px 10px 10px 10px;
+    }
+
+    .hero-part > img,
+    .second-style > img {
+        margin-top: 30px;
+        width: 100%;
+    }
+
+    .hero-part h1 {
+        font-size: 20px;
+    }
+
+    .hero-part p,
+    .second-style p,
+    .third-style > p {
+        margin: 20px 0px;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .bottom-nav a,
+    .anchor-style {
+        margin-left: 5px;
+        font-size: 12px;
+        text-decoration: none;
+        color: #1b75d0;
+    }
+
+    .button-style {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    main > h1 {
+        font-size: 16px;
+        margin: 40px 0 20px 0;
+        text-align: center;
+    }
+
+    .second-style > div,
+    .third-style > div {
+        width: 90%;
+        margin: 10px 10px 10px 10px;
+    }
+
+    .logo-pic {
+        margin-bottom: 0px;
+        height: 25px;
+    }
+
+    .split-row {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .third-style {
+        margin-top: 40px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .dual-nav a {
+        display: inline-block;
+    }
 }
 
 @media (min-width: 481px) and (max-width: 1023px) {
@@ -434,14 +474,11 @@ main > h1 {
 
     .third-style {
         border-radius: 10px;
-        width: 93%;
+        width: 100%;
+        box-sizing: border-box;
     }
 
     main > h1 {
         text-align: center;
     }
 }
-
-
-
-

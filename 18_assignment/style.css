@@ -79,6 +79,97 @@ header .dark-button {
     color: white;
 }
 
+@media (max-width: 480px){
+
+    menu{
+        display: none;
+    }
+    .search {
+        border: solid red;
+    }
+
+    header>img{
+        display: none;
+    }
+
+    header{
+        display: flex;
+        flex-direction: column-reverse;
+        border: solid red;
+    }
+
+     main {
+        margin: 55px 10px 70px 180px;
+    }
+
+    menu {
+        list-style: none;
+        text-decoration: none;
+        position: fixed;
+        left: 10px;
+        margin-top: 40px;
+    }
+
+    .hero-part {
+        flex-direction: column;
+    }
+
+    .hero-part > div {
+        width: 500px;
+        margin: 60px 0 50px 50px;
+    }
+
+    .hero-part > img {
+        margin: auto;
+        width: 480px;
+    }
+
+    .second-style {
+        flex-direction: column;
+    }
+
+    .second-style > div {
+        margin: 40px 20px 10px 35px;
+    }
+
+    .second-style > img {
+        align-self: flex-end;
+        width: 95%;
+    }
+
+    .logo-pic {
+        height: 40px;
+        margin-bottom: 20px;
+    }
+
+    /*3rd sytle          4th column yung may split*/
+
+    .split-row {
+        flex-direction: column;
+    }
+
+    .third-style {
+        border-radius: 10px;
+        width: 93%;
+    }
+
+    main > h1 {
+        text-align: center;
+    }
+
+
+
+
+
+    
+
+    main {
+        margin: 0px;
+    }
+
+
+}
+
 /*MAAAAAAAAINNNNNNNNNNN CONTEEEEEEEEENTTTT*/
 
 main {
@@ -271,7 +362,7 @@ main > h1 {
     padding: 40px 20px 50px 35px;
 }
 
-@media (max-width: 1023px) {
+@media (min-width: 481px) and (max-width: 1023px) {
     .secondary-nav {
         display: none;
     }
@@ -350,3 +441,7 @@ main > h1 {
         text-align: center;
     }
 }
+
+
+
+

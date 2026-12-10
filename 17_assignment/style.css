@@ -10,12 +10,12 @@ body {
 header {
     background-image: url(assets/banner.png);
     background-size: 100% 100%;
-    height: 700px;
+    height: 100vh;
 }
 
 .log-in-strip {
     height: 50px;
-    margin: 0 5%;
+    margin: 0 140px;
     padding-top: 15px;
     display: flex;
     justify-content: space-between;
@@ -63,10 +63,10 @@ header {
 
 .center-header {
     text-align: center;
-    width: 50%;
-    height: 50%;
+    width: 580px;
+    height: 500px;
     margin-inline: auto;
-    margin-top: 160px;
+    margin-top: 100px;
 }
 
 .center-header h1 {
@@ -131,7 +131,7 @@ form button:hover,
 }
 
 main {
-    margin: 0 10%;
+    margin: 0 8%;
 }
 
 /*DROOOOOOOOOOOP DOWWWWWWWWWWWWWWWW*/
@@ -151,7 +151,6 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
 }
 
 .top-ten h2 {
@@ -168,15 +167,9 @@ main {
 
 /*MORE REASSONNNNNNNNNS TO JOINNNNNNNNN*/
 
-h2 {
-    margin-top: 60px;
-}
-
 .box-container {
     display: flex;
-    justify-content: space-between;
     gap: 15px;
-    flex-wrap: wrap;
 }
 
 .box-container > div {
@@ -185,12 +178,12 @@ h2 {
     flex-direction: column;
     justify-content: space-between;
     background: linear-gradient(to bottom right, #191f41, #200d16);
-    padding: 25px 20px;
+    padding: 15px 20px;
     border-radius: 10px;
 }
 
 .box-container div h3 {
-    font-size: 20px;
+    font-size: 18px;
 }
 
 .box-container div p {
@@ -221,10 +214,6 @@ h2 {
 
 .buttom-sub {
     align-items: center;
-}
-
-.qna div h3 {
-    font-size: 20px;
 }
 
 .qna h4 {
@@ -263,14 +252,57 @@ h4 {
     font-weight: lighter;
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 480px) {
+    header {
+        height: 70vh;
+    }
+
+    .log-in-strip {
+        height: 25px;
+        margin: 0 10px;
+        padding-top: 20px;
+    }
+
+    .log-in-strip div {
+        display: flex;
+        align-items: center;
+    }
+
+    .translation-container {
+        padding: 5px 8px;
+        width: 40px;
+    }
+
+    .translate-icon {
+        height: 12px;
+        margin-right: 5px;
+    }
+
+    .language {
+        width: 20px;
+        color: white;
+    }
+
+    .log-in-strip button {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .center-header {
+        width: 80%;
+        height: 500px;
+        margin-top: 80px;
+    }
+
     .center-header h1 {
-        font-size: 45px;
-        line-height: 50px;
+        font-size: 20px;
+        margin-bottom: 0;
+        line-height: 25px;
     }
 
     .center-header h2 {
-        font-size: 16px;
+        font-size: 12px;
+        margin: 10px 0;
     }
 
     .center-header h3 {
@@ -278,19 +310,60 @@ h4 {
     }
 
     form {
-        height: 30px;
+        display: flex;
+        flex-direction: column;
+        height: 60px;
+        gap: 10px;
     }
 
-    form button {
+    form input::placeholder {
         font-size: 12px;
     }
 
-    h2 {
-        margin-top: 60px;
+    form button {
+        font-size: 14px;
+        width: 40%;
+        padding: 8px 6px;
+        align-self: center;
+    }
+
+    .trending-now > h2,
+    .reasons > h2,
+    .qna > h2 {
+        font-size: 14px;
+        margin-top: 30px;
+    }
+
+    .content-type,
+    .country {
+        display: none;
+    }
+
+    .top-ten img {
+        width: 25vw;
+    }
+
+    main {
+        margin: 0 10px;
+    }
+
+    .secondary-thumbnail {
+        display: none;
+    }
+
+    .top-ten h2 {
+        font-size: 14px;
+        border-radius: 3px;
+    }
+
+    .top-ten h2:hover {
+        background-color: rgba(39, 39, 39, 0.808);
     }
 
     .box-container {
+        display: flex;
         flex-direction: column;
+        gap: 15px;
     }
 
     .box-container > div {
@@ -299,7 +372,8 @@ h4 {
     }
 
     .box-container div h3 {
-        font-size: 18px;
+        font-size: 16px;
+        margin: 0 0;
     }
 
     .box-container div p {
@@ -311,15 +385,44 @@ h4 {
         height: 30px;
     }
 
-    .qna div h3 {
-        font-size: 16px;
+    .qna img {
+        width: 20px;
+    }
+
+    .qna div {
+        padding: 0 10px;
+    }
+
+    .qna h3 {
+        font-size: 14px;
+    }
+
+    .qna h4 {
+        margin-top: 14px;
     }
 
     main form {
-        width: 600px;
+        width: 70%;
     }
 
-    td a {
+    .sub-container > button {
+        width: 50%;
+    }
+
+    footer > a {
+        font-size: 14px;
+    }
+
+    footer {
+        margin: 50px 10px;
+    }
+
+    tr {
+        display: flex;
+        flex-direction: column;
+    }
+
+    td > a {
         font-size: 12px;
     }
 
@@ -328,3 +431,176 @@ h4 {
         font-weight: lighter;
     }
 }
+
+@media (min-width:481px) and (max-width:1023px){
+
+    header {
+        height: 800px;
+    }
+
+    .log-in-strip {
+        height: 40px;
+        margin: 0 30px;
+        padding-top: 20px;
+    }
+
+    .translation-container {
+        padding: 8px 8px;
+        width: 100px;
+    } 
+
+    .translate-icon {
+        height: 14px;
+        margin-right: 5px;
+    }
+
+    .language {
+        width: 80px;
+        color: white;
+    }
+
+    .log-in-strip button {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .center-header {
+        width: 50%;
+        height: 500px;
+        margin-top: 150px;
+    }
+
+    .center-header h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+        line-height: 50px;
+    }
+
+    .center-header h2 {
+        font-size: 18px;
+        margin: 15px 0;
+    }
+
+    .center-header h3 {
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: row;
+        height: 50px;
+        gap: 10px;
+    }
+
+    form input::placeholder {
+        font-size: 16px;
+    }
+
+    form button {
+        font-size: 18px;
+        width: 40%;
+        height: 100%;
+        align-self: center;
+    }
+
+
+
+    .trending-now > h2,
+    .reasons > h2,
+    .qna > h2 {
+        font-size: 24px;
+        margin-top: 30px;
+    }
+
+
+    .top-ten img {
+        width: 18%;
+    }
+
+    main {
+        margin: 0 30px;
+    }
+
+
+    .top-ten h2 {
+        font-size: 14px;
+        border-radius: 3px;
+    }
+
+    .top-ten h2:hover {
+        background-color: rgba(39, 39, 39, 0.808);
+    }
+
+    .box-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .box-container > div {
+        padding: 40px 30px;
+        border-radius: 10px;
+    }
+
+    .box-container div h3 {
+        font-size: 20px;
+        margin: 0 0;
+    }
+
+    .box-container div p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .image-container {
+        height: 40px;
+    }
+
+    .qna img {
+        width: 30px;
+    }
+
+    .qna div {
+        padding: 12px 20px;
+    }
+
+    .qna h3 {
+        font-size: 16px;
+    }
+
+    .qna h4 {
+        margin-top: 20px;
+        font-size: 16px;
+    }
+
+    main form {
+        width: 80%;
+    }
+
+    .sub-container > button {
+        width: 50%;
+    }
+
+    footer > a {
+        font-size: 14px;
+    }
+
+    footer {
+        margin: 50px 30px;
+    }
+
+    td > a {
+        font-size: 12px;
+    }
+
+    h4 {
+        font-size: 12px;
+        font-weight: lighter;
+    }
+    
+}
+
+
+
+

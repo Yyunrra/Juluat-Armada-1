@@ -432,8 +432,7 @@ h4 {
     }
 }
 
-@media (min-width:481px) and (max-width:1023px){
-
+@media (min-width: 481px) and (max-width: 1023px) {
     header {
         height: 800px;
     }
@@ -447,7 +446,7 @@ h4 {
     .translation-container {
         padding: 8px 8px;
         width: 100px;
-    } 
+    }
 
     .translate-icon {
         height: 14px;
@@ -504,15 +503,12 @@ h4 {
         align-self: center;
     }
 
-
-
     .trending-now > h2,
     .reasons > h2,
     .qna > h2 {
         font-size: 24px;
         margin-top: 30px;
     }
-
 
     .top-ten img {
         width: 18%;
@@ -521,7 +517,6 @@ h4 {
     main {
         margin: 0 30px;
     }
-
 
     .top-ten h2 {
         font-size: 14px;
@@ -598,9 +593,4 @@ h4 {
         font-size: 12px;
         font-weight: lighter;
     }
-    
 }
-
-
-
-

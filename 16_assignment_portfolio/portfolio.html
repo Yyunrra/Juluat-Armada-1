@@ -25,32 +25,33 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
-<body>
-    <div class="container">
-        <h1 class="text-center fs-8 mt-10">Welcome to My Portfolio</h1>
-        <div class="container justify-content-start"></div>
-            <nav class="navbar navbar-expand-lg">
-                <ul class="navbar-nav">
-                    <li><a class="nav-link" href="#about-me">About Me</a></li>
-                    <li><a class="nav-link" href="#projects">Projects</a></li>
-                    <li><a class="nav-link" href="#contact">Contact Me</a></li>
-                </ul>
-            </nav>
-        </div>   
+<body class="container">
+    <div class="container text-center">
+        <h1 class="text-center fs-8 pt-5 text-primary">Welcome to My Portfolio</h1>
+        <div class="container "></div>
+        <nav class="navbar navbar-expand-lg">
+            <ul class="navbar-nav justify-content-center w-100">
+                <li><a class="nav-link" href="#about-me">About Me</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
     </div>
     </header>
 
-    <main>
-        <section id="about-me">
-            <h2>About Me</h2>
-            <p>Hello,I am Iris <br>I am an Information Technology student interested in web development, UI/UX design. I
+    <main class="container ">
+        <section class="container border border-3 rounded-5 px-5 py-5 col-9 my-5">
+            <h2 class="text-primary">About Me</h2>
+            <p class="fs-3 mt-5">Hello,I am Iris</p>
+            <p>I am an Information Technology student interested in web development, UI/UX design. I
                 enjoy incorporating creative ideas to my projects. I love colors and maximalism</p>
-            <img src="muka.jpeg" alt="Photo of Iris Nahara" style="max-width:100px">
+            <img src="muka.jpeg" alt="Photo of Iris Nahara" class="col-4 mt-5 img-fluid rounded">
         </section>
 
-        <section id="projects">
-            <h2>My Projects</h2>
-            <table>
+        <section class="container col-9 justify-content-center border border-3 rounded-5 p-5">
+            <h2 class="text-primary">My Projects</h2>
+            <table class="table ">
                 <thead>
                     <tr>
                         <th>Project Name</th>
@@ -98,68 +99,70 @@
         </section>
     </main>
 
-    <form action="/submit_form" method="POST">
+    <form class="container justify-content-center col-6 border border-2 rounded-5 p-5 my-5">
         <section>
-            <br>
-            <br>
-            <h2 id="contact">Contact Me</h2>
-            <label for="full-name">Full Name:</label>
-            <input type="text" id="full-name" name="full-name">
+            <h2 class="fs-3 mb-5 text-primary">Contact Me</h2>
+            <div class="d-flex">
+                <label class="form-label" for="full-name">Full Name:</label>
+                <input class="form-control w-50" type="text" id="full-name" name="full-name">
+            </div>
 
-            <br><br>
-
-            <label for="email-address">Email Adderess:</label>
-            <input type="text" id="email-address" name="email-address">
+            <div class="d-flex mt-3">
+                <label for="email-address">Email Adderess:</label>
+                <input class="form-control w-50" type="text" id="email-address" name="email-address">
+            </div>
         </section>
 
         <section>
-            <h3>How did you hear about this portfolio?</h3>
+            <h3 class="fs-4 mt-5">How did you hear about this portfolio?</h3>
+            <div>
 
-            <input type="radio" id="friend" name="mode" value="friend">
-            <label for="friend">Friend</label>
-            <br>
+                <input class="form-check-input" type="radio" id="friend" name="mode" value="friend">
+                <label class="form-check-label" for="friend">Friend</label>
+            </div>
+            <div>
+                <input class="form-check-input" type="radio" id="socmed" name="mode" value="socmed">
+                <label class="form-check-label" for="socmed">Social Media</label>
+            </div>
+            <div>
 
-            <input type="radio" id="socmed" name="mode" value="socmed">
-            <label for="socmed">Social Media</label>
-            <br>
+                <input class="form-check-input" type="radio" id="search-engine" name="mode" value="search-engine">
+                <label class="form-check-label" for="search-engine">Search Engine</label>
+            </div>
 
-            <input type="radio" id="search-engine" name="mode" value="search-engine">
-            <label for="search-engine">Search Engine</label>
-            <br>
+            <div>
+                <input class="form-check-input" type="radio" id="other" name="mode" value="other">
+                <label class="form-check-label" for="other">Other</label>
 
-            <input type="radio" id="other" name="mode" value="other">
-            <label for="other">Other</label>
-            <br>
+            </div>
         </section>
 
         <section>
-            <h3>Skill/Interest</h3>
+            <h3 class="fs-4 mt-5">Skill/Interest</h3>
+            <div>
+                <input class="form-check-input" type="checkbox" id="web-dev" name="skills">
+                <label class="form-check-label" for="web-dev">Web Development</label>
+            </div>
 
-            <input type="checkbox" id="web-dev" name="skills">
-            <label for="web-dev">Web Development</label>
-            <br>
-
-            <input type="checkbox" id="design" name="skills">
-            <label for="design">Design</label>
-            <br>
-
-            <input type="checkbox" id="photo" name="skills">
-            <label for="photo">Photography</label>
-            <br>
+            <div>
+                <input class="form-check-input" type="checkbox" id="design" name="skills">
+                <label class="form-check-label" for="design">Design</label>
+            </div>
+            <div>
+                <input class="form-check-input" type="checkbox" id="photo" name="skills">
+                <label class="form-check-label" for="photo">Photography</label>
+            </div>
         </section>
 
         <section>
-            <br>
-            <h3><label for="textbox"><strong>Comments and Messages:</strong></label></h3>
-            <br>
-            <textarea id="textbox" name="textbox"></textarea>
+            <label class="fs-5 mt-5" for="textbox"><strong>Comments and Messages:</strong></label>
+            <textarea class="form-control mt-4" rows="4" id="textbox" name="textbox"></textarea>
         </section>
-        <br>
-        <input type="submit" value="Submit">
+        <input class="btn btn-primary mt-3" type="submit" value="Submit">
 
     </form>
 
-    <footer>
+    <footer class="container text-center">
         <p>© Iris Nahara B. Juluat 2026</p>
     </footer>
 

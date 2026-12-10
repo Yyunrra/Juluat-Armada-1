@@ -5,14 +5,14 @@ body{
 }
 
 main{
-    margin: 100px 500px;
+    margin: 100px 100px;
 }
 
 h1 {
     color: #ef2863;
     font-size: 70px;
     font-weight: bolder;
-    margin: 100px 0px 70px 0px;
+    margin: 50px 0px 20px 0px;
 }
 
 h2 {
@@ -81,7 +81,7 @@ th, td{
 }
 /* FORM PART -----------------------------------------*/
 form{
-    margin: 0px 600px;
+    margin: 0px 300px;
     border: dashed #f3a8af 5px;
     border-radius: 30px;
     padding: 10px 100px;
